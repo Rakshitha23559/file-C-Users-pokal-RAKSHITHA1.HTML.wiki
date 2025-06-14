@@ -7,11 +7,7 @@ Welcome to the file-C-Users-pokal-RAKSHITHA1.HTML wiki!
 <body>
     <H1>MY PORTFOLIO</H1>
     <STYLE>
-    body {
-    font-family: Arial;
-    text-align: center;
-    }
-    </STYLE>
+        </STYLE>
     <header>
         <h1>WelCOME TO My Portfolio</h1>
         <p>
