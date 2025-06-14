@@ -1,6 +1,8 @@
 Welcome to the file-C-Users-pokal-RAKSHITHA1.HTML wiki!
 <!DOCTYPE html>
 <html>
+<head>
+<title>MY PORTFOLIO</title>
 <body>
     <H1>MY PORTFOLIO</H1>
     
