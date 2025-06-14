@@ -2,10 +2,16 @@ Welcome to the file-C-Users-pokal-RAKSHITHA1.HTML wiki!
 <!DOCTYPE html>
 <html>
 <head>
-<title>MY PORTFOLIO</title>
+    <title>My Portfolio</title>
+</head>
 <body>
     <H1>MY PORTFOLIO</H1>
-    
+    <STYLE>
+    body {
+    font-family: Arial;
+    text-align: center;
+}
+    </STYLE>
     <header>
         <h1>WelCOME TO My Portfolio</h1>
         <p>
@@ -31,5 +37,6 @@ Welcome to the file-C-Users-pokal-RAKSHITHA1.HTML wiki!
 </body>
 </html>
 git clone <repository-file:///C:/Users/pokal/RAKSHITHA1.HTML#>
+
 
 ![WhatsApp Image 2025-06-14 at 12 26 55 PM](https://github.com/user-attachments/assets/e557726a-d635-45b3-b03b-035058665aa0)
