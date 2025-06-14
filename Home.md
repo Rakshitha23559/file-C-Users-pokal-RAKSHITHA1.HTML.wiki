@@ -6,12 +6,12 @@ Welcome to the file-C-Users-pokal-RAKSHITHA1.HTML wiki!
 </head>
 <body>
     <H1>MY PORTFOLIO</H1>
-    <STYLE>
+    <style>
     body {
     font-family: Arial;
     text-align: center;
 }
-    </STYLE>
+    </style>
     <header>
         <h1>WelCOME TO My Portfolio</h1>
         <p>
